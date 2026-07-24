@@ -42,4 +42,4 @@ const sourceSchema = new mongoose.Schema(
   { timestamps: true },
 );
 
-export default mongoose.Model("Source", sourceSchema);
+export default mongoose.model("Source", sourceSchema);
