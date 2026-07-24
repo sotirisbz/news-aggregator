@@ -9,6 +9,8 @@
   "scripts": {
     "dev": "node --watch --env-file=.env server.js",
     "start": "node --env-file=.env server.js",
+    "seed": "node --env-file=.env scripts/seedSources.js",
+    "fetch": "node --env-file=.env scripts/fetchOnce.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -19,6 +21,8 @@
     "cors": "^2.8.6",
     "express": "^5.2.1",
     "express-rate-limit": "^8.6.0",
-    "mongoose": "^9.8.0"
+    "mongoose": "^9.8.0",
+    "node-cron": "^4.6.0",
+    "rss-parser": "^3.13.0"
   }
 }

@@ -4,8 +4,10 @@ import rateLimit from "express-rate-limit";
 import connectDB from "./config/db.js";
 import articleRoutes from "./routes/articles.js";
 import sourceRoutes from "./routes/sources.js";
+import { startFetchJob } from "./jobs/fetchJob.js";
 
 connectDB();
+startFetchJob();
 
 const app = express();
 
